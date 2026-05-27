@@ -2,8 +2,8 @@ const DB_URL = 'https://big-bear-test-default-rtdb.firebaseio.com';
 const ADMIN_PIN = '1234';
 
 const TRIP_DATES = {
-  sunday: '2026-05-24',
-  monday: '2026-05-25',
+  sunday: '2026-05-26',
+  monday: '2026-05-27',
 };
 
 const DEFAULT_SCHEDULE = {
