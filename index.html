@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Bear 2026 🏔️</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2D3A2E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-emoji">🏔️</div>
+    <h1>Big Bear 2026</h1>
+    <div class="crew">Kyle · Jyselle · Adrian · Arella · Mommy · Daddy</div>
+  </div>
+
+  <div class="clock-section">
+    <div id="clock">--:-- --</div>
+    <div id="date">Loading...</div>
+    <div id="trip-status"></div>
+  </div>
+
+  <div id="announcement"></div>
+
+  <div class="tabs">
+    <button class="tab" data-day="sunday">☀️ Sunday</button>
+    <button class="tab" data-day="monday">🚗 Monday</button>
+  </div>
+
+  <div id="schedule-list">
+    <p class="empty">Loading schedule...</p>
+  </div>
+
+  <div class="admin-link">
+    <a href="admin.html">🔧 Admin</a>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Big Bear 2026</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="admin-header">
+    <h1>🔧 Admin Panel</h1>
+    <a href="index.html">← Back to schedule</a>
+  </div>
+
+  <div class="pin-section" id="pin-section">
+    <h2>Enter your PIN</h2>
+    <div>
+      <input type="password" id="pin-input" maxlength="4" inputmode="numeric" placeholder="••••">
+    </div>
+    <div style="margin-top:8px">
+      <button class="btn-primary" onclick="checkPin()">Enter</button>
+    </div>
+    <div id="pin-error"></div>
+  </div>
+
+  <div id="admin-panel">
+
+    <button class="btn-seed" onclick="seedDefaultSchedule()">🌲 Load Big Bear Default Schedule</button>
+
+    <div class="section-title">📢 Announcement</div>
+    <div class="ann-row">
+      <input type="text" id="ann-input" placeholder="Post a message to the crew...">
+      <button class="btn-primary" onclick="saveAnnouncement()">Save</button>
+    </div>
+    <div id="ann-saved"></div>
+
+    <hr class="divider">
+
+    <div class="section-title">📅 Schedule</div>
+    <div class="day-tabs">
+      <button class="day-tab active" data-day="sunday">☀️ Sunday</button>
+      <button class="day-tab" data-day="monday">🚗 Monday</button>
+    </div>
+
+    <div id="event-list"></div>
+
+    <hr class="divider">
+
+    <div class="section-title">➕ Add Event</div>
+    <div class="add-form">
+      <input type="time" id="new-time">
+      <input type="text" id="new-title" placeholder="Title (e.g. Lunch)">
+      <input type="text" id="new-desc" placeholder="Description (e.g. BBQ Chicken 🍗)">
+      <button class="btn-add" onclick="addEvent()">Add Event</button>
+    </div>
+
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

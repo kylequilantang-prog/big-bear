@@ -1,0 +1,13 @@
+{
+  "name": "Big Bear 2026",
+  "short_name": "Big Bear",
+  "description": "Trip schedule for the Big Bear crew",
+  "start_url": "/big-bear/",
+  "display": "standalone",
+  "background_color": "#2D3A2E",
+  "theme_color": "#2D3A2E",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
